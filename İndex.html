@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acem Akgöl | Dijital Menü</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10140d;color:white;font-family:Arial}
+header{text-align:center;padding:35px 15px;background:#192315;border-bottom:4px solid #d9ae39}
+header h1{color:#eac65d;font-size:32px;margin:5px}
+header h2{margin:8px}
+header p{color:#ddd}
+.container{max-width:850px;margin:auto;padding:15px}
+.section{background:#28351e;color:#f4d36a;padding:14px;border-radius:10px;margin-top:25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:#20271b;border:1px solid #66532b;border-radius:13px;overflow:hidden}
+.item img{width:100%;height:145px;object-fit:cover}
+.info{padding:12px}
+.info h3{font-size:15px;margin:0 0 10px}
+.price{color:#f4d36a;font-weight:bold;font-size:19px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:13px 5px;border-bottom:1px solid #444}
+.row b{color:#f4d36a;white-space:nowrap}
+.list{background:#20271b;padding:10px;border-radius:12px}
+.call{display:inline-block;background:#d9ae39;color:#111;padding:15px 25px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:15px}
+footer{text-align:center;padding:30px;color:#e5c66a}
+@media(max-width:400px){.item img{height:110px}.info{padding:9px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ACEM AKGÖL</h1>
+<h2>DÖNER & İSKENDER</h2>
+<p>🔥 GERÇEK HATAY LEZZETİ!</p>
+<p>Ücretsiz Sınırsız Meze İkramı</p>
+<a class="call" href="tel:05513496363">☎ SİPARİŞ VER</a>
+</header>
+
+<div class="container">
+
+<h2 class="section">🌯 TAVUK DÖNER</h2>
+<div class="grid">
+<div class="item">
+<img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600" alt="Hatay dürüm">
+<div class="info"><h3>Hatay Usulü Tavuk</h3><span class="price">100 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?w=600" alt="Tavuk dürüm">
+<div class="info"><h3>Klasik Lavaş Tavuk</h3><span class="price">100 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600" alt="Döner">
+<div class="info"><h3>Tam Somun Tavuk</h3><span class="price">100 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Sandviç">
+<div class="info"><h3>Boru Dürüm Tavuk</h3><span class="price">200 TL</span></div>
+</div>
+</div>
+
+<div class="list">
+<div class="row"><span>Zurna Dürüm Tavuk</span><b>200 TL</b></div>
+<div class="row"><span>Psikopat Dürüm Tavuk</span><b>200 TL</b></div>
+<div class="row"><span>Kaşarlı Hatay Usulü Tavuk</span><b>170 TL</b></div>
+<div class="row"><span>Kaşarlı Boru Dürüm</span><b>250 TL</b></div>
+<div class="row"><span>Kaşarlı Zurna Dürüm</span><b>250 TL</b></div>
+<div class="row"><span>Kaşarlı Psikopat Dürüm</span><b>250 TL</b></div>
+<div class="row"><span>Porsiyon Tavuk</span><b>350 TL</b></div>
+<div class="row"><span>Yarım Porsiyon Tavuk</span><b>250 TL</b></div>
+<div class="row"><span>İskender Porsiyon Tavuk</span><b>400 TL</b></div>
+</div>
+
+<h2 class="section">🍲 ÇORBA VE TATLI</h2>
+<div class="grid">
+<div class="item">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="Çorba">
+<div class="info"><h3>Mercimek Çorbası</h3><span class="price">100 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=600" alt="Ezogelin">
+<div class="info"><h3>Ezogelin Çorbası</h3><span class="price">100 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Sütlaç">
+<div class="info"><h3>Ev Yapımı Sütlaç 200 ml</h3><span class="price">75 TL</span></div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Sütlaç">
+<div class="info"><h3>Ev Yapımı Sütlaç 300 ml</h3><span class="price">100 TL</span></div>
+</div>
+</div>
+
+<h2 class="section">🍟 PATATES TABAĞI</h2>
+<div class="list">
+<div class="row"><span>Patates Tabağı Porsiyon</span><b>150 TL</b></div>
+<div class="row"><span>Patates Tabağı Yarım</span><b>75 TL</b></div>
+</div>
+
+<h2 class="section">🥤 İÇECEKLER</h2>
+<div class="list">
+<div class="row"><span>Ayran</span><b>30 TL</b></div>
+<div class="row"><span>Kola</span><b>60 TL</b></div>
+<div class="row"><span>Şalgam</span><b>60 TL</b></div>
+<div class="row"><span>Soda</span><b>30 TL</b></div>
+<div class="row"><span>Limonata</span><b>60 TL</b></div>
+<div class="row"><span>Gazoz Sade</span><b>60 TL</b></div>
+<div class="row"><span>Gazoz Portakal</span><b>60 TL</b></div>
+<div class="row"><span>Su</span><b>20 TL</b></div>
+<div class="row"><span>Çay</span><b>İKRAM</b></div>
+</div>
+
+</div>
+
+<footer>
+<h2>ACEM AKGÖL</h2>
+<p>📍 Bahçelievler • Novada Park karşısı</p>
+<p>Akgöl Otel altı • Şanlıurfa</p>
+<p>☎ 0551 349 63 63</p>
+<p>☎ 0414 313 60 60</p>
+</footer>
+
+</body>
+</html>
